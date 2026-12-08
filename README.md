@@ -35,10 +35,6 @@ Stack: R
 - Finance: derivatives pricing, volatility modelling, risk management
 - Tools: Microsoft Excel, PowerPoint
 
-## Outside of code
-
-Head of Finance Department at Interact.
-
 ## Contact
 
 [LinkedIn](https://www.linkedin.com/in/elloumiz)
