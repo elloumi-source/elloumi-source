@@ -1,40 +1,35 @@
-# Hi, I'm Zeineb
+# Hi, I'm Zeineb 👋
 
-Master's student in Money, Banking, Finance and Insurance (MBFA) at Paris 1 Panthéon-Sorbonne. I work on derivatives pricing, volatility modelling and risk, with Python and R.
+Master's student in **Money, Banking, Finance & Insurance (MBFA)** at **Paris 1 Panthéon-Sorbonne**, currently on a gap year working in **FX derivatives at BIAT**. I'm looking for a **6-month internship in finance from February/March 2027**, with asset management as my long-term goal.
 
-Looking for a 6-month internship in finance starting February or March 2027.
+📍 Paris · 📫 ze.elloumi.zeineb@gmail.com · 💼 [LinkedIn](https://www.linkedin.com/in/elloumiz)
+
+---
+
+## What I'm interested in
+- Asset management and portfolio construction
+- Fixed income, macro and markets
+- Derivatives pricing and risk management
+- Quantitative finance in Python
 
 ## Projects
 
-### Options pricing toolkit
-Python toolkit to price European and American options with Black-Scholes-Merton, a Cox-Ross-Rubinstein binomial tree and Monte Carlo (antithetic variates), with analytical Greeks and implied volatility. The binomial tree converges to the Black-Scholes price, and the Monte Carlo price is reported with its standard error. Includes unit tests.
+### 📈 [portfolio-optimization-backtest](https://github.com/elloumi-source/portfolio-optimization-backtest)
+Walk-forward backtest of long-only allocation rules (equal weight, minimum variance, maximum Sharpe, risk parity) on 9 US ETFs, 2008–2020. Rolling 3-year estimation window, monthly rebalancing, no look-ahead, 10 bps transaction costs, compared with 60/40 and SPY-only benchmarks. Includes risk metrics (max drawdown, VaR/CVaR, turnover), efficient frontier, risk contributions and unit tests.
+*Python · NumPy · pandas · SciPy · matplotlib*
 
-Stack: Python, NumPy, SciPy, Matplotlib, Pytest
-
-[View the repository](https://github.com/elloumi-source/options-pricing-toolkit)
-
-### Volatility of currency pairs
-Comparison of realised volatility, EWMA, GARCH, EGARCH and GJR-GARCH models on currency pairs.
-
-Stack: Python
-
-### Retirement savings, difference-in-differences
-Econometrics project (2023) estimating the effect of a policy on retirement savings with a difference-in-differences design.
-
-Stack: R
-
-## Experience
-
-- BIAT, FX derivatives trading room: internship
-- AfricInvest: private debt, financial analysis and risk management
+### 🧮 [options-pricing-toolkit](https://github.com/elloumi-source/options-pricing-toolkit)
+Pricing of European and American options and their Greeks: Black-Scholes-Merton, Cox-Ross-Rubinstein binomial tree, Monte Carlo with antithetic variates, implied volatility. Built from public textbook formulas only.
+*Python · NumPy · SciPy*
 
 ## Skills
+**Languages & tools:** Python (NumPy, pandas, SciPy, matplotlib), VBA, Excel, LaTeX, Git
+**Finance:** derivatives pricing, risk measures (VaR, CVaR), portfolio optimisation, financial analysis, Bloomberg (Bloomberg Market Concepts certified)
+**Languages:** French and Arabic (native), English (fluent), Chinese (beginner)
 
-- Languages: Python, R, Stata, VBA
-- Data: pandas, NumPy, Power BI
-- Finance: derivatives pricing, volatility modelling, risk management
-- Tools: Microsoft Excel, PowerPoint
+## Experience
+- **BIAT**, FX derivatives desk: P&L and reporting automation in VBA and Python (ongoing)
+- **AfricInvest**, private debt: financial analysis and investment recommendations
 
-## Contact
-
-[LinkedIn](https://www.linkedin.com/in/elloumiz)
+---
+*Open to internship opportunities in asset management and markets. Feel free to reach out!*
