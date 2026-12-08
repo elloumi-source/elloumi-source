@@ -1,4 +1,4 @@
-# Hi, I'm Zeineb 👋
+# Hi, I'm Zeineb !
 
 Master's student in **Money, Banking, Finance & Insurance (MBFA)** at **Paris 1 Panthéon-Sorbonne**, currently on a gap year working in **FX derivatives at BIAT**. I'm looking for a **6-month internship in finance from February/March 2027**, with asset management as my long-term goal.
 
