@@ -1,8 +1,8 @@
-# Hi, I'm Zeineb !
+# Hi, I'm Zeineb
 
 Master's student in **Money, Banking, Finance & Insurance (MBFA)** at **Paris 1 Panthéon-Sorbonne**, currently on a gap year working in **FX derivatives at BIAT**. I'm looking for a **6-month internship in finance from February/March 2027**, with asset management as my long-term goal.
 
-📍 Paris · 📫 ze.elloumi.zeineb@gmail.com · 💼 [LinkedIn](https://www.linkedin.com/in/elloumiz)
+Paris · ze.elloumi.zeineb@gmail.com · [LinkedIn](https://www.linkedin.com/in/elloumiz)
 
 ---
 
@@ -14,11 +14,11 @@ Master's student in **Money, Banking, Finance & Insurance (MBFA)** at **Paris 1 
 
 ## Projects
 
-### 📈 [portfolio-optimization-backtest](https://github.com/elloumi-source/portfolio-optimization-backtest)
+### [portfolio-optimization-backtest](https://github.com/elloumi-source/portfolio-optimization-backtest)
 Walk-forward backtest of long-only allocation rules (equal weight, minimum variance, maximum Sharpe, risk parity) on 9 US ETFs, 2008–2020. Rolling 3-year estimation window, monthly rebalancing, no look-ahead, 10 bps transaction costs, compared with 60/40 and SPY-only benchmarks. Includes risk metrics (max drawdown, VaR/CVaR, turnover), efficient frontier, risk contributions and unit tests.
 *Python · NumPy · pandas · SciPy · matplotlib*
 
-### 🧮 [options-pricing-toolkit](https://github.com/elloumi-source/options-pricing-toolkit)
+### [options-pricing-toolkit](https://github.com/elloumi-source/options-pricing-toolkit)
 Pricing of European and American options and their Greeks: Black-Scholes-Merton, Cox-Ross-Rubinstein binomial tree, Monte Carlo with antithetic variates, implied volatility. Built from public textbook formulas only.
 *Python · NumPy · SciPy*
 
